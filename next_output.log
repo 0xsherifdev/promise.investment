@@ -19,3 +19,4 @@
 ✓ Starting...
 ✓ Ready in 4s
  GET / 200 in 2.2s (compile: 1579ms, render: 653ms)
+ GET / 200 in 1023ms (compile: 221ms, render: 803ms)
