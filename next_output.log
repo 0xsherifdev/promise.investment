@@ -11,3 +11,11 @@
 ✓ Ready in 1456ms
 ○ Compiling / ...
  GET / 200 in 5.1s (compile: 4.6s, render: 506ms)
+⚠ Found a change in next.config.ts. Restarting the server to apply the changes...
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3001
+- Network:       http://192.168.0.2:3001
+
+✓ Starting...
+✓ Ready in 4s
+ GET / 200 in 2.2s (compile: 1579ms, render: 653ms)

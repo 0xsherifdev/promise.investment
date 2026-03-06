@@ -3,6 +3,7 @@ export const siteData = {
     headline: "Invest with confidence and absolute clarity",
     subheading: "Aura provides secure investments, intelligent portfolio tracking, and expert insights for the modern investor looking to build long term wealth.",
     cta: "Start Investing Today",
+    image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop", // Abstract data/finance visual
   },
   trust: {
     statement: "Trusted by forward thinking investors and industry leaders worldwide",
@@ -16,6 +17,7 @@ export const siteData = {
   about: {
     title: "Who We Are",
     description: "At Aura, we believe that building wealth should be transparent, secure, and accessible. We combine deep financial expertise with intuitive technology to offer investment opportunities that were once reserved for the few. Our mission is to empower individuals to achieve financial independence through informed and strategic investing.",
+    image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?q=80&w=2070&auto=format&fit=crop" // Professional meeting/architecture
   },
   features: {
     title: "Everything you need to grow your wealth",
@@ -69,19 +71,19 @@ export const siteData = {
         quote: "Aura has completely transformed how I manage my investments. The platform is intuitive, and the transparency is refreshing.",
         author: "Sarah Jenkins",
         role: "Angel Investor",
-        image: "https://placehold.co/100x100/e7e5e4/1c1917?text=SJ"
+        image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=600&auto=format&fit=crop" // Professional woman
       },
       {
         quote: "The level of insight and the quality of the opportunities on this platform are unmatched. It feels like having a private wealth manager.",
         author: "Marcus Chen",
         role: "Technology Executive",
-        image: "https://placehold.co/100x100/e7e5e4/1c1917?text=MC"
+        image: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=600&auto=format&fit=crop" // Professional man
       },
       {
         quote: "I appreciate the clean interface and the straightforward reporting. No jargon, just clear performance metrics.",
         author: "Elena Rodriguez",
         role: "Small Business Owner",
-        image: "https://placehold.co/100x100/e7e5e4/1c1917?text=ER"
+        image: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=600&auto=format&fit=crop" // Professional woman
       }
     ]
   },
@@ -100,8 +102,8 @@ export const blogPosts = [
     excerpt: "Learn how to identify and navigate different economic phases to protect and grow your investment portfolio.",
     date: "October 12, 2023",
     author: "James Wilson",
-    authorImage: "https://placehold.co/50x50/e7e5e4/1c1917?text=JW",
-    coverImage: "https://placehold.co/800x400/f5f5f4/1c1917?text=Market+Cycles",
+    authorImage: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?q=80&w=150&auto=format&fit=crop",
+    coverImage: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?q=80&w=1200&auto=format&fit=crop",
     content: `
       Navigating the financial markets requires a deep understanding of market cycles. These cycles are driven by a complex interplay of economic indicators, corporate earnings, and investor psychology. By recognizing the current phase of the market, investors can make more informed decisions and position their portfolios for long term growth.
 
@@ -119,8 +121,8 @@ export const blogPosts = [
     excerpt: "Why traditional stock and bond splits might not be enough in today's complex financial landscape.",
     date: "November 05, 2023",
     author: "Elena Rodriguez",
-    authorImage: "https://placehold.co/50x50/e7e5e4/1c1917?text=ER",
-    coverImage: "https://placehold.co/800x400/f5f5f4/1c1917?text=Diversification",
+    authorImage: "https://images.unsplash.com/photo-1580489944761-15a19d654956?q=80&w=150&auto=format&fit=crop",
+    coverImage: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop",
     content: `
       For decades, the standard advice for portfolio diversification was a simple split between stocks and bonds. However, in today's interconnected and rapidly evolving financial landscape, this traditional approach may no longer provide optimal protection against volatility.
 
@@ -138,8 +140,8 @@ export const blogPosts = [
     excerpt: "An overview of how artificial intelligence and blockchain are transforming investment strategies.",
     date: "December 18, 2023",
     author: "Marcus Chen",
-    authorImage: "https://placehold.co/50x50/e7e5e4/1c1917?text=MC",
-    coverImage: "https://placehold.co/800x400/f5f5f4/1c1917?text=Tech+Trends",
+    authorImage: "https://images.unsplash.com/photo-1556157382-97eda2d62296?q=80&w=150&auto=format&fit=crop",
+    coverImage: "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?q=80&w=1200&auto=format&fit=crop",
     content: `
       The financial industry is undergoing a profound transformation driven by rapid technological advancements. Artificial intelligence and blockchain are at the forefront of this revolution, reshaping how investments are analyzed, executed, and managed.
 
